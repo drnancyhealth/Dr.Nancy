@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="style.css" rel="stylesheet" />
+    <title>Dr.Nancy</title>
+    <link rel="icon" type="image/png" href="./image/logo.png">
+</head>
+
+<body class="bg-background text-on-background font-body-md text-body-md">
+    <!-- 1. Header (Navigation) -->
+    <header class="header bg-surface-container-lowest fixed top-0 z-50 w-full border-b border-outline-variant">
+        <div
+            class="flex flex-row-reverse justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto h-20">
+
+            <!-- CTA -->
+            <div>
+                <!-- Desktop CTA -->
+                <a class="hidden md:block bg-primary text-on-primary px-6 py-2 rounded-full font-bold hover:opacity-90 transition"
+                    href="#booking">
+                    احجز موعدك
+                </a>
+
+                <a class="md:hidden bg-primary text-on-primary px-4 py-1.5 rounded-full text-label-md font-bold"
+                    href="#booking">
+                    احجز الآن </a>
+            </div>
+
+            <!-- Nav (في النص) -->
+            <nav id="navMenu"
+                class="hidden md:flex flex-col md:flex-row gap-8 items-center md:static absolute top-20 right-0 inset-x-0 md:w-auto bg-surface-container-lowest border-b border-outline-variant py-4 md:border-0">
+
+                <a class="nav-link active" href="#">الرئيسية</a>
+                <a class="nav-link" href="#about">عن الطبيب</a>
+                <a class="nav-link" href="#services">الخدمات</a>
+                <a class="nav-link" href="#plans">خطة الجلسات</a>
+
+            </nav>
+
+            <div class="flex h-full justify-center items-center gap-7">
+                <div id="logo" class="font-headline-sm text-headline-sm font-bold text-primary">
+                    د. نانسي
+                </div>
+                <div>
+                    <button id="menuBtn"
+                        class="md:hidden text-primary transition-all active:opacity-80 active:scale-95 flex items-center justify-center h-10 w-10 leading-none">
+                        <span class="material-symbols-outlined leading-none">menu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="pt-20">
+        <!-- 2. Hero Section -->
+        <section class="relative min-h-[600px] flex items-center overflow-hidden bg-surface-container-low">
+            <div
+                class="max-w-container-max mx-auto px-margin-mobile md:px-gutter w-full grid md:grid-cols-2 gap-12 items-center py-16 md:py-section-gap">
+                <div class="hero-content z-10 text-right">
+                    <h1
+                        class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">
+                        رحلتك نحو التغيير الإيجابي تبدأ من هنا</h1>
+                    <p class="text-body-lg font-body-lg text-on-surface-variant mb-10 max-w-lg ml-auto">نقدم حلولاً
+                        سلوكية مبنية على أسس علمية لمساعدتك أنت وعائلتك على تحقيق التوازن النفسي والنمو الشخصي في بيئة
+                        آمنة ومهنية.</p>
+                    <div class="flex flex-col sm:flex-row-reverse gap-4 justify-start">
+                        <a class="bg-primary text-on-primary px-8 py-4 rounded-lg font-headline-sm flex items-center justify-center gap-2 hover:opacity-95 transition-all shadow-sm active:scale-95"
+                            href="#booking">
+                            احجز موعدك
+                            <span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+                        </a>
+                        <a class="border border-primary text-primary px-8 py-4 rounded-lg font-headline-sm flex items-center justify-center gap-2 hover:bg-surface transition-all active:scale-95"
+                            href="#services">
+                            اكتشف خدماتنا
+                        </a>
+                    </div>
+                </div>
+                <div class="relative hero-image">
+                    <div class="absolute -inset-4 bg-primary-container opacity-10 rounded-full blur-3xl"></div>
+                    <img alt="Consultation Room"
+                        class="relative z-10 w-full max-w-full h-[400px] md:h-[500px] object-cover rounded-xl shadow-sm border border-outline-variant"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKYGBf6nkUyeBDCvkjabVHiwmq76pFBC_n2U7YD2m9AFMok-tFZ_rZyRUiNpDZ2WKg_1SpzNzpskkYyDfXm9Od1lww-TFxt8iFLSC50U8UpDWsi4dCZ1bTITFftzQws-Gdi6eWVoWFGuPiLV7u4_wnrz-1ZK37nt1OktSkN_0zmbxLpyGdS2vQ9m6ZAbjkhwW1azaN2qHvmJyMaw5Dev4_sm4VoVv2PSu87HH3uI0szI0GxSDCsERa3qGvZBbt1UedSEQoQ8RgF1Ri" />
+                </div>
+            </div>
+        </section>
+        <!-- 3. About Section -->
+        <section class="bg-surface py-section-gap" id="about" aria-labelledby="about-heading">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+                <div class="grid md:grid-cols-12 gap-12 items-center">
+                    <div class="md:col-span-5 order-2 md:order-1">
+                        <div class="bg-surface-container-lowest p-2 rounded-xl border border-outline-variant">
+                            <img alt="د. نانسي أخصائية التوحد والتخاطب وتعديل السلوك"
+                                class="w-full h-[500px] object-cover rounded-lg" src="./image/Personal pic.png"
+                                loading="lazy" decoding="async" />
+                        </div>
+                    </div>
+                    <div class="md:col-span-7 order-1 md:order-2 text-right">
+                        <span
+                            class="text-label-caps font-label-caps text-secondary mb-4 block uppercase tracking-wider">عن
+                            الطبيبة</span>
+                        <h2 class="font-headline-md text-headline-md text-primary mb-6">د. نانسي اخصائيه توحد وتخاطب
+                            فئات خاصه وتعديل سلوك</h2>
+                        <div class="space-y-6 text-on-surface-variant font-body-md text-body-md leading-relaxed">
+                            <p>بخبرة تزيد عن عشر سنوات في مجال دعم ذوي الاحتياجات الخاصة، أكرس ممارستي المهنية لمساعدة
+                                الأطفال والأسر على تجاوز التحديات السلوكية والنطقية باستخدام أحدث المنهجيات العلمية
+                                المثبتة.</p>
+                            <p>أؤمن بأن التدخل المبكر والنهج المخصص لكل حالة هو المفتاح لتحقيق أقصى قدر من الاستقلالية
+                                والاندماج الاجتماعي. تخصصي يجمع بين الممارسة الإكلينيكية الدقيقة والتعاطف الإنساني
+                                العميق.</p>
+                            <div class="grid grid-cols-2 gap-6 pt-6">
+                                <div class="border-r-2 border-primary pr-4">
+                                    <h4 class="counter font-bold text-primary text-headline-sm" data-target="15"
+                                        ria-label="10 سنوات خبره"></h4>
+                                    <p class="text-label-md">سنوات خبرة</p>
+                                </div>
+                                <div class="border-r-2 border-primary pr-4">
+                                    <h4 class="counter font-bold text-primary text-headline-sm" data-target="700"
+                                        ria-label="500 حالة ناجحة"></h4>
+                                    <p class="text-label-md">حالة ناجحة</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 4.Experience Section -->
+        <section class="py-section-gap bg-surface-container-low" id="experience" aria-labelledby="experience-heading">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+                <div class="text-center mb-16">
+                    <span class="text-label-caps font-label-caps text-secondary mb-4 block uppercase tracking-wider">
+                        الخبرات المهنية
+                    </span>
+
+                    <h2 id="experience-heading" class="font-headline-md text-headline-md text-primary mb-6">
+                        مسيرة مهنية متنوعة في التخاطب وتعديل السلوك
+                    </h2>
+
+                    <p class="text-on-surface-variant max-w-3xl mx-auto">
+                        خبرة عملية في المستشفيات والمراكز الطبية المتخصصة داخل مصر والمملكة العربية السعودية،
+                        مع تقديم خدمات التقييم والعلاج والتأهيل للأطفال وذوي الاحتياجات الخاصة.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <article
+                        class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant hover:shadow-md transition-all text-right">
+                        <div class="w-14 h-14 bg-surface-container rounded-lg flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined text-primary">
+                                location_city
+                            </span>
+                        </div>
+
+                        <h3 class="font-headline-sm text-primary mb-3">
+                            مركز المدينة المنورة
+                        </h3>
+
+                        <p class="text-on-surface-variant">
+                            الجمعية الشرعية – بنها
+                        </p>
+                    </article>
+
+                    <article
+                        class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant hover:shadow-md transition-all text-right">
+                        <div class="w-14 h-14 bg-surface-container rounded-lg flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined text-primary">
+                                medical_services
+                            </span>
+                        </div>
+
+                        <h3 class="font-headline-sm text-primary mb-3">
+                            عيادات جنى جرين
+                        </h3>
+
+                        <p class="text-on-surface-variant">
+                            حدائق أكتوبر
+                        </p>
+                    </article>
+
+                    <article
+                        class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant hover:shadow-md transition-all text-right">
+                        <div class="w-14 h-14 bg-surface-container rounded-lg flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined text-primary">
+                                health_and_safety
+                            </span>
+                        </div>
+
+                        <h3 class="font-headline-sm text-primary mb-3">
+                            عيادات برفكت
+                        </h3>
+
+                        <p class="text-on-surface-variant">
+                            خدمات متخصصة في التخاطب والتأهيل السلوكي
+                        </p>
+                    </article>
+
+                    <article
+                        class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant hover:shadow-md transition-all text-right">
+                        <div class="w-14 h-14 bg-surface-container rounded-lg flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined text-primary">
+                                local_hospital
+                            </span>
+                        </div>
+
+                        <h3 class="font-headline-sm text-primary mb-3">
+                            عيادات تاج التخصصي
+                        </h3>
+
+                        <p class="text-on-surface-variant">
+                            خدمات تشخيص وعلاج اضطرابات النطق واللغة
+                        </p>
+                    </article>
+
+                    <article
+                        class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant hover:shadow-md transition-all text-right">
+                        <div class="w-14 h-14 bg-surface-container rounded-lg flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined text-primary">
+                                public
+                            </span>
+                        </div>
+
+                        <h3 class="font-headline-sm text-primary mb-3">
+                            مراكز طبية بالمملكة العربية السعودية
+                        </h3>
+
+                        <p class="text-on-surface-variant">
+                            خبرة في برامج التأهيل والتخاطب ضمن فرق طبية متعددة التخصصات
+                        </p>
+                    </article>
+
+                    <article
+                        class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant hover:shadow-md transition-all text-right">
+                        <div class="w-14 h-14 bg-surface-container rounded-lg flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined text-primary">
+                                emergency
+                            </span>
+                        </div>
+
+                        <h3 class="font-headline-sm text-primary mb-3">
+                            مستشفى المطرية
+                        </h3>
+
+                        <p class="text-on-surface-variant">
+                            تقديم خدمات التقييم والعلاج في بيئة طبية متكاملة
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+        <!-- 5. Services Section -->
+        <section class="py-section-gap bg-surface-container-low" id="services">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter text-center">
+                <span class="text-label-caps font-label-caps text-secondary mb-4 block uppercase tracking-wider">خدماتنا
+                    التخصصية</span>
+                <h2 class="font-headline-md text-headline-md text-primary mb-16">حلول متكاملة للتوازن السلوكي واللغوي
+                </h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div
+                        class="service-card bg-surface-container-lowest p-10 rounded-xl border border-outline-variant hover:shadow-md transition-all text-right group">
+                        <div
+                            class="w-16 h-16 bg-surface-container rounded-lg flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
+                            <span class="material-symbols-outlined text-primary group-hover:text-on-primary text-3xl"
+                                data-icon="psychology">psychology</span>
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-4">التقييم السلوكي الشامل</h3>
+                        <p class="text-on-surface-variant mb-6">تحليل دقيق للأنماط السلوكية واللغوية باستخدام اختبارات
+                            مقننة لتحديد الأسباب الجذرية ووضع خارطة طريق للعلاج.</p>
+                        <ul class="space-y-3">
+                            <li class="flex flex-row-reverse items-center gap-2 text-label-md">
+                                <span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle"
+                                    data-weight="fill">check_circle</span>
+                                <span>اختبار العمر العقلى والزمنى</span>
+                            </li>
+                            <li class="flex flex-row-reverse items-center gap-2 text-label-md">
+                                <span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle"
+                                    data-weight="fill">check_circle</span>
+                                <span>تحليل الوظائف التنفيذية</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- Service 2 -->
+                    <div
+                        class="service-card bg-surface-container-lowest p-10 rounded-xl border border-outline-variant hover:shadow-md transition-all text-right group">
+                        <div
+                            class="w-16 h-16 bg-surface-container rounded-lg flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
+                            <span class="material-symbols-outlined text-primary group-hover:text-on-primary text-3xl"
+                                data-icon="diversity_3">diversity_3</span>
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-4">جلسات تعديل السلوك</h3>
+                        <p class="text-on-surface-variant mb-6">جلسات فردية وجماعية تهدف إلى استبدال السلوكيات السلبية
+                            بأخرى إيجابية تعزز جودة الحياة وتطور المهارات الاجتماعية.</p>
+                        <ul class="space-y-3">
+                            <li class="flex flex-row-reverse items-center gap-2 text-label-md">
+                                <span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle"
+                                    data-weight="fill">check_circle</span>
+                                <span>العلاج السلوكي التطبيقي (ABA)</span>
+                            </li>
+                            <li class="flex flex-row-reverse items-center gap-2 text-label-md">
+                                <span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle"
+                                    data-weight="fill">check_circle</span>
+                                <span>تدريبات مهارات التواصل</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- Service 3 -->
+                    <div
+                        class="service-card bg-surface-container-lowest p-10 rounded-xl border border-outline-variant hover:shadow-md transition-all text-right group">
+                        <div
+                            class="w-16 h-16 bg-surface-container rounded-lg flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
+                            <span class="material-symbols-outlined text-primary group-hover:text-on-primary text-3xl"
+                                data-icon="family_restroom">family_restroom</span>
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm text-primary mb-4">التخاطب وفئات خاصة</h3>
+                        <p class="text-on-surface-variant mb-6">برامج مخصصة لعلاج اضطرابات النطق والكلام وتأخر اللغة لدى
+                            أطفال التوحد والفئات الخاصة.</p>
+                        <ul class="space-y-3">
+                            <li class="flex flex-row-reverse items-center gap-2 text-label-md">
+                                <span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle"
+                                    data-weight="fill">check_circle</span>
+                                <span>تنمية المهارات اللغوية</span>
+                            </li>
+                            <li class="flex flex-row-reverse items-center gap-2 text-label-md">
+                                <span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle"
+                                    data-weight="fill">check_circle</span>
+                                <span>علاج اللدغات والتأتأة</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 6. Target Audience -->
+        <section class="py-section-gap bg-surface">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+                <div class="flex flex-col md:flex-row-reverse gap-12 items-center">
+                    <div class="w-full md:w-1/2 text-right">
+                        <h2 class="font-headline-md text-headline-md text-primary mb-8">من هم المستهدفون من خدماتنا؟
+                        </h2>
+                        <div class="space-y-4 cards">
+                            <div
+                                class="card-item flex flex-row-reverse items-start gap-4 p-4 rounded-lg bg-surface-container-lowest border border-outline-variant">
+                                <div class="bg-secondary-container p-2 rounded-lg">
+                                    <span class="material-symbols-outlined text-primary"
+                                        data-icon="child_care">child_care</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-primary">أطفال التوحد</h4>
+                                    <p class="text-sm text-on-surface-variant">برامج متكاملة لتطوير التفاعل الاجتماعي
+                                        والتواصل البصري واللفظي.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="card-item flex flex-row-reverse items-start gap-4 p-4 rounded-lg bg-surface-container-lowest border border-outline-variant">
+                                <div class="bg-secondary-container p-2 rounded-lg">
+                                    <span class="material-symbols-outlined text-primary"
+                                        data-icon="record_voice_over">record_voice_over</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-primary">حالات تأخر النطق</h4>
+                                    <p class="text-sm text-on-surface-variant">تحفيز لغوي وتدريبات نطق متخصصة لتحسين
+                                        القدرة التعبيرية.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="card-item flex flex-row-reverse items-start gap-4 p-4 rounded-lg bg-surface-container-lowest border border-outline-variant">
+                                <div class="bg-secondary-container p-2 rounded-lg">
+                                    <span class="material-symbols-outlined text-primary"
+                                        data-icon="psychology_alt">psychology_alt</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-primary">الفئات الخاصة</h4>
+                                    <p class="text-sm text-on-surface-variant">دعم حالات متلازمة داون وصعوبات التعلم
+                                        وتشتت الانتباه.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <img alt="Target Group" class="rounded-2xl shadow-sm border border-outline-variant"
+                            src="./image/who.png" />
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 7. Session Plans -->
+        <section class="py-section-gap bg-surface-container-low" id="plans">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+                <div class="text-center mb-16">
+                    <h2 class="font-headline-md text-headline-md text-primary">رحلتك العلاجية: خطوة بخطوة</h2>
+                    <p class="text-on-surface-variant mt-4">نظام عمل دقيق يضمن التقدم المستمر والشفافية التامة</p>
+                </div>
+                <div class="relative">
+                    <div
+                        class="hidden md:block absolute top-1/2 left-0 right-0 h-0.5 bg-outline-variant -translate-y-1/2 z-0">
+                    </div>
+                    <div class="grid md:grid-cols-4 gap-8 relative z-10">
+                        <div
+                            class="transition-all duration-300 ease-out hover:scale-[1.03] bg-surface-container-lowest p-6 rounded-xl border border-outline-variant text-center">
+                            <div
+                                class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center mx-auto mb-4 font-bold">
+                                ١</div>
+                            <h4 class="font-bold text-primary mb-2">المقابلة الأولى</h4>
+                            <p class="text-sm text-on-surface-variant">جلسة استكشافية لفهم التاريخ السلوكي وتحديد
+                                الأهداف الأولية.</p>
+                        </div>
+                        <div
+                            class="transition-all duration-300 ease-out hover:scale-[1.03] bg-surface-container-lowest p-6 rounded-xl border border-outline-variant text-center">
+                            <div
+                                class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center mx-auto mb-4 font-bold">
+                                ٢</div>
+                            <h4 class="font-bold text-primary mb-2">التقييم الفني</h4>
+                            <p class="text-sm text-on-surface-variant">تطبيق اختبارات تخصصية لقياس القدرات بدقة علمية.
+                            </p>
+                        </div>
+                        <div
+                            class="transition-all duration-300 ease-out hover:scale-[1.03] bg-surface-container-lowest p-6 rounded-xl border border-outline-variant text-center">
+                            <div
+                                class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center mx-auto mb-4 font-bold">
+                                ٣</div>
+                            <h4 class="font-bold text-primary mb-2">الخطة الفردية</h4>
+                            <p class="text-sm text-on-surface-variant">تصميم برنامج مخصص يتضمن الفنيات والجداول الزمنية.
+                            </p>
+                        </div>
+                        <div
+                            class="transition-all duration-300 ease-out hover:scale-[1.03] bg-surface-container-lowest p-6 rounded-xl border border-outline-variant text-center">
+                            <div
+                                class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center mx-auto mb-4 font-bold">
+                                ٤</div>
+                            <h4 class="font-bold text-primary mb-2">التنفيذ والمتابعة</h4>
+                            <p class="text-sm text-on-surface-variant">بدء الجلسات مع تقييم دوري للنتائج وتعديل المسار
+                                عند الحاجة.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 8. Parent Testimonials -->
+        <section id="testimonials" class="py-section-gap bg-surface" aria-labelledby="testimonials-heading">
+
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+
+                <h2 id="testimonials-heading" class="font-headline-md text-headline-md text-primary text-center mb-16">
+                    آراء الأهالي وشركاء النجاح
+                </h2>
+
+                <!-- Swiper -->
+                <div class="swiper testimonialSwiper">
+                    <div class="swiper-wrapper"></div>
+
+                    <!-- buttons -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <!-- 9. Certifications & Awards -->
+        <section class="py-16 bg-surface-container-low border-y border-outline-variant">
+            <div
+                class="max-w-container-max mx-auto px-margin-mobile md:px-gutter text-[13px] md:text-[14.5px] flex flex-wrap md:flex-nowrap justify-center gap-12 items-center opacity-70">
+                <div class="flex items-center gap-2 grayscale hover:grayscale-0 transition-all">
+                    <span class="material-symbols-outlined text-primary text-4xl" data-icon="verified">verified</span>
+                    <span class="font-bold text-primary">Licensed to practice the profession by AUC</span>
+                </div>
+                <div class="flex items-center gap-2 grayscale hover:grayscale-0 transition-all">
+                    <span class="material-symbols-outlined text-primary text-4xl" data-icon="school">school</span>
+                    <span class="font-bold text-primary">The Kangaroo – Speech-Language Pathologist</span>
+                </div>
+                <div class="flex items-center gap-2 grayscale hover:grayscale-0 transition-all">
+                    <span class="material-symbols-outlined text-primary text-4xl"
+                        data-icon="workspace_premium">workspace_premium</span>
+                    <span class="font-bold text-primary">Clinical Excellence Award 2023</span>
+                </div>
+            </div>
+        </section>
+        <!-- 10. FAQs -->
+        <section class="py-section-gap bg-surface" id="faq">
+            <div class="max-w-2xl mx-auto px-margin-mobile md:px-gutter">
+                <h2 class="font-headline-md text-headline-md text-primary text-center mb-12">الأسئلة المتكررة</h2>
+                <div class="space-y-4">
+                    <div class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden">
+                        <button
+                            class="w-full p-6 text-right flex flex-row-reverse justify-between items-center hover:bg-surface-container transition-colors">
+                            <span class="font-bold text-primary">كم تستغرق الجلسة الواحدة؟</span>
+                            <span
+                                class="arrow material-symbols-outlined text-primary transition-transform duration-300 ease-out"
+                                data-icon="expand_more">expand_more</span>
+                        </button>
+                        <div class="px-6 pt-0 pb-0 text-on-surface-variant text-sm h-0 opacity-0 overflow-hidden">تتراوح
+                            مدة الجلسة الفردية بين ٤٥ إلى ٦٠
+                            دقيقة حسب الحالة ونوع التدخل المتبع.</div>
+                    </div>
+                    <div class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden">
+                        <button
+                            class="w-full p-6 text-right flex flex-row-reverse justify-between items-center hover:bg-surface-container transition-colors">
+                            <span class="font-bold text-primary">هل الجلسات متاحة عبر الإنترنت؟</span>
+                            <span
+                                class="material-symbols-outlined text-primary transition-transform duration-300 ease-out arrow"
+                                data-icon="expand_more">expand_more</span>
+                        </button>
+                        <div class="px-6 pt-0 pb-0 text-on-surface-variant text-sm h-0 opacity-0 overflow-hidden">نعم،
+                            نوفر جلسات استشارية عن بعد عبر منصات
+                            آمنة لضمان الخصوصية والراحة للمرضى خارج المدينة.</div>
+                    </div>
+                    <div class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden">
+                        <button
+                            class="w-full p-6 text-right flex flex-row-reverse justify-between items-center hover:bg-surface-container transition-colors">
+                            <span class="font-bold text-primary">متى أبدأ بملاحظة النتائج؟</span>
+                            <span
+                                class="material-symbols-outlined text-primary transition-transform duration-300 ease-out arrow"
+                                data-icon="expand_more">expand_more</span>
+                        </button>
+                        <div class="px-6 pt-0 pb-0 text-on-surface-variant text-sm h-0 opacity-0 overflow-hidden">يختلف
+                            ذلك من حالة لأخرى، ولكن معظم
+                            المراجعين يبدأون بملاحظة تغييرات إيجابية أولية خلال أول ٤ إلى ٦ جلسات منتظمة.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 11. Booking Section -->
+        <section class="py-section-gap bg-surface-container-low" id="booking">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+                <div class="bg-primary text-on-primary rounded-2xl p-8 md:p-16 flex flex-col items-center text-center">
+                    <h2 class="font-headline-md text-headline-md mb-6">احجز موعدك الآن</h2>
+                    <p class="text-primary-fixed mb-12 opacity-90 max-w-2xl">نحن هنا لدعمك ومساعدة عائلتك. تواصل معنا
+                        مباشرة عبر واتساب أو تفضل بزيارتنا في مقر العيادة.</p>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 w-full">
+
+                        <!-- WhatsApp Action -->
+                        <div
+                            class="group bg-white/10 p-6 rounded-xl border border-white/20 flex flex-col items-center transition-all duration-300 hover:bg-white/20 hover:-translate-y-1">
+
+                            <!-- Main Icon (Messages) -->
+                            <div
+                                class="w-12 h-12 bg-white text-primary rounded-full flex items-center justify-center mb-4 transition-all duration-300 group-hover:bg-primary group-hover:text-white">
+
+                                <!-- Messages Icon -->
+                                <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM20 16H5.2L4 17.2V4H20V16Z" />
+                                </svg>
+
+                            </div>
+
+                            <!-- Lines -->
+                            <div class="flex flex-col gap-3 text-center">
+
+                                <!-- WhatsApp -->
+                                <a href="https://wa.me/201012799741" target="_blank"
+                                    class="flex items-center justify-center gap-2 p-2 rounded-lg hover:bg-white/10 transition cursor-pointer">
+
+                                    <span class="text-sm font-bold">التواصل عبر واتساب</span>
+
+                                    <svg class="w-5 h-5" viewBox="0 0 32 32" fill="currentColor">
+                                        <path
+                                            d="M16.001 0C7.164 0 0 7.163 0 16c0 2.822.737 5.58 2.136 8.01L0 32l8.216-2.103A15.93 15.93 0 0 0 16.001 32C24.837 32 32 24.837 32 16S24.837 0 16.001 0z" />
+                                        <path
+                                            d="M24.096 21.447c-.338.95-1.983 1.748-2.732 1.856-.749.109-1.695.155-2.737-.178-.631-.201-1.442-.469-2.492-.923-4.386-1.896-7.247-6.317-7.469-6.613-.223-.296-1.788-2.379-1.788-4.539s1.136-3.221 1.539-3.661c.403-.44.878-.55 1.171-.55h.843c.265 0 .622-.101.972.738.35.839 1.19 2.896 1.296 3.106.106.211.177.457.036.753-.141.296-.212.474-.421.728-.211.253-.443.566-.632.761-.211.211-.431.44-.185.863.246.423 1.094 1.8 2.348 2.916 1.612 1.437 2.972 1.882 3.395 2.093.423.211.669.177.915-.106.246-.282 1.052-1.229 1.333-1.652.282-.423.563-.352.95-.211.387.141 2.455 1.158 2.877 1.369.423.211.704.317.809.493.106.176.106 1.017-.232 1.968z" />
+                                    </svg>
+
+                                </a>
+
+                                <!-- TikTok -->
+                                <a href="https://www.tiktok.com/@dr.nanncyy_elmaadawy?_r=1&_t=ZS-97JWeENhmrd"
+                                    target="_blank"
+                                    class="flex items-center justify-center gap-2 p-2 rounded-lg hover:bg-white/10 transition cursor-pointer">
+
+                                    <span class="text-sm font-bold">تابع قناتي على التيك توك</span>
+
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M12 2v9.2c-1-.8-2.3-1.2-3.6-1.2C5 10 2.5 12.5 2.5 15.6S5 21.2 8.4 21.2 14.2 18.7 14.2 15.6V8.5c1.3 1 2.9 1.7 4.6 1.8V7.1c-2.1-.2-3.8-1.8-4.1-3.9H12z" />
+                                    </svg>
+
+                                </a>
+
+                            </div>
+                        </div>
+
+                        <!-- Phone Action -->
+                        <a href="tel:+201012799741"
+                            class="group bg-white/10 p-6 rounded-xl border border-white/20 flex flex-col items-center transition-all duration-300 hover:bg-white/20 hover:-translate-y-1">
+
+                            <div
+                                class="w-12 h-12 bg-white text-primary rounded-full flex items-center justify-center mb-4 transition-all duration-300 group-hover:bg-primary group-hover:text-white">
+
+                                <span class="material-symbols-outlined text-3xl">call</span>
+
+                            </div>
+
+                            <h4 class="font-bold text-lg mb-2">اتصل بنا</h4>
+                            <p class="text-sm font-bold">+201012799741</p>
+                        </a>
+
+                        <!-- Address -->
+                        <div
+                            class="group bg-white/10 p-6 rounded-xl border border-white/20 flex flex-col items-center transition-all duration-300 hover:bg-white/20 hover:-translate-y-1">
+
+                            <div
+                                class="w-12 h-12 bg-white text-primary rounded-full flex items-center justify-center mb-4 transition-all duration-300 group-hover:bg-primary group-hover:text-white">
+
+                                <span class="material-symbols-outlined text-3xl">location_on</span>
+
+                            </div>
+
+                            <h4 class="font-bold text-lg mb-2">العنوان</h4>
+                            <p class="text-xs">عيادات تاج، عيادات برفكت بمول البنفسج2 بحدائق أكتوبر - مصر </p>
+                        </div>
+
+                        <!-- Working Hours -->
+                        <div
+                            class="group bg-white/10 p-6 rounded-xl border border-white/20 flex flex-col items-center transition-all duration-300 hover:bg-white/20 hover:-translate-y-1">
+
+                            <div
+                                class="w-12 h-12 bg-white text-primary rounded-full flex items-center justify-center mb-4 transition-all duration-300 group-hover:bg-primary group-hover:text-white">
+
+                                <span class="material-symbols-outlined text-3xl">schedule</span>
+
+                            </div>
+
+                            <h4 class="font-bold text-lg mb-2">مواعيد العمل</h4>
+                            <p class="text-sm font-bold">حسب التواصل معنا</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- 12. Footer -->
+    <footer class="bg-surface-container-lowest w-full py-section-gap border-t border-outline-variant">
+        <div
+            class="flex flex-col md:flex-row-reverse justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto gap-8">
+            <div class="text-center md:text-right">
+                <div class="font-headline-sm text-headline-sm font-bold text-primary mb-2">د. نانسي</div>
+                <p class="text-caption text-on-surface-variant max-w-xs">أخصائية توحد، تخاطب فئات خاصة وتعديل سلوك.</p>
+            </div>
+            <div class="flex flex-row-reverse gap-6">
+                <a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer font-label-md text-label-md"
+                    href="#">سياسة الخصوصية</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer font-label-md text-label-md"
+                    href="#">الشروط والأحكام</a>
+            </div>
+            <div class="text-on-surface-variant font-label-md text-label-md text-center md:text-right">
+                جميع الحقوق محفوظة © ٢٠٢٦ د. نانسي
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#55676f",
+                        "on-error-container": "#93000a",
+                        "primary": "#005c86",
+                        "background": "#f7f9fb",
+                        "secondary-container": "#d2e6ef",
+                        "primary-fixed-dim": "#8aceff",
+                        "on-error": "#ffffff",
+                        "primary-container": "#0e76a8",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-container": "#5d727d",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-dim": "#d8dadc",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-surface-variant": "#40484f",
+                        "on-tertiary-fixed": "#071e27",
+                        "surface": "#f7f9fb",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#455a64",
+                        "on-primary-fixed": "#001e2f",
+                        "on-tertiary-fixed-variant": "#354a53",
+                        "surface-tint": "#006491",
+                        "tertiary-fixed-dim": "#b4cad6",
+                        "surface-variant": "#e0e3e5",
+                        "outline": "#707880",
+                        "surface-bright": "#f7f9fb",
+                        "outline-variant": "#bfc7d0",
+                        "on-secondary-fixed-variant": "#374951",
+                        "on-surface": "#191c1e",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-tertiary-container": "#e5f6ff",
+                        "tertiary-fixed": "#cfe6f2",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#b6cad2",
+                        "surface-container": "#eceef0",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#191c1e",
+                        "secondary-fixed": "#d2e6ef",
+                        "on-secondary-fixed": "#0b1e24",
+                        "secondary": "#4f6169",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#004c6e",
+                        "inverse-surface": "#2d3133",
+                        "surface-container-low": "#f2f4f6",
+                        "on-primary-container": "#ebf5ff",
+                        "inverse-primary": "#8aceff",
+                        "primary-fixed": "#c9e6ff",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "max-width": "1280px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "section-gap": "80px",
+                        "container-max": "1120px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "headline-lg-mobile": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "headline-lg": ["Manrope"],
+                        "headline-sm": ["Manrope"],
+                        "label-md": ["Manrope"],
+                        "label-caps": ["Manrope"],
+                        "caption": ["Manrope"],
+                        "display-lg": ["Manrope"],
+                        "display-lg-mobile": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
